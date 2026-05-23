@@ -1,0 +1,18 @@
+1. Features (What the model will look at)
+Presence of words like “free”, “win”, “offer”, “urgent”
+Number of links in the message
+Length of the message
+Use of capital letters (e.g., “WIN NOW!!!”)
+Sender information (unknown or suspicious sender)
+
+2. Data Needed
+A dataset of emails/messages
+Each message should be labeled as:
+Spam
+Not Spam (Ham)
+
+3. Possible Mistakes
+False Positive: Normal message marked as spam
+Example: Important email goes to spam
+False Negative: Spam message not detected
+Example: Fake offer appears in inbox

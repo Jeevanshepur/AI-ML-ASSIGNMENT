@@ -1,0 +1,24 @@
+1. College – Student Performance Prediction
+Problem: Predict student marks or performance
+Input → Output:
+Attendance, study hours, previous marks → Final exam score or grade
+2. Healthcare – Disease Prediction
+Problem: Predict possible disease based on symptoms
+Input → Output:
+Symptoms (fever, cough, headache) → Predicted disease (flu, cold, etc.)
+3. Shopping – Product Recommendation
+Problem: Suggest products to users
+Input → Output:
+User search history, past purchases → Recommended products
+4. College – Attendance Alert System
+Problem: Identify students with low attendance
+Input → Output:
+Attendance records → Warning or alert message
+5. Healthcare – Patient Risk Prediction
+Problem: Predict if a patient is at high risk
+Input → Output:
+Age, BP, sugar level → Risk level (low/high)
+6. Shopping – Price Prediction
+Problem: Predict price of a product
+Input → Output:
+Product features, brand, demand → Estimated price

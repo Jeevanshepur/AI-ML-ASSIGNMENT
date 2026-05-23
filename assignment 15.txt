@@ -1,0 +1,9 @@
+             Weather
+            /   |    \
+        Sunny Rainy  Cloudy
+         /      |        |
+     Humidity  No     Yes
+      /   \
+   High   Normal
+    |       |
+   No      Yes
